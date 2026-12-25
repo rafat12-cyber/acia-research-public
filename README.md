@@ -17,3 +17,9 @@ This repository does not contain commercial source code, confidential datasets, 
 ## Related links
 
 [Founder portfolio](https://github.com/rafat12-cyber)
+
+## AMIG — proposed initiative
+
+AMIG is a separate proposed applied research topic investigating cost-quality tradeoffs in policy-constrained multi-model routing. It is not a validated finding or a change to existing ACIA research conclusions.
+
+Status: validation pending. No measured savings, novelty, production readiness or benchmark results are claimed.
